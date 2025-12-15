@@ -1,0 +1,625 @@
+{
+  "data": [
+    {
+      "operator_id": 99,
+      "name": "Connect Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 3
+    },
+    {
+      "operator_id": 147,
+      "name": "Hathway Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 159,
+      "name": "ACT Fibernet",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 180,
+      "name": "Nextra Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 182,
+      "name": "Spectra",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 185,
+      "name": "Tikona Infinet Pvt Ltd ",
+      "billFetchResponse": 0,
+      "high_commission_channel": 1,
+      "kyc_required": 0,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 186,
+      "name": "TTN BroadBand",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 201,
+      "name": "Asianet Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 219,
+      "name": "Asianet Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 220,
+      "name": "Airtel Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 221,
+      "name": "Comway Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 222,
+      "name": "Fusionnet Web Services Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 308,
+      "name": "Alliance Broadband Services Pvt. Ltd.",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 313,
+      "name": "Apple Broadband Services Pvt. Ltd.",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 344,
+      "name": "Limras Eronet",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 362,
+      "name": "DEN Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 367,
+      "name": "Digiway Net Pvt. Ltd.",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 9
+    },
+    {
+      "operator_id": 370,
+      "name": "ION",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 371,
+      "name": "DWAN Supports Private Ltd",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 382,
+      "name": "Excell Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 385,
+      "name": "Ficus Telecom Pvt Ltd",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 388,
+      "name": "Flash Fibernet",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 414,
+      "name": "GTPL KCBPL Broadband Pvt Ltd",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 445,
+      "name": "Instanet Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 10
+    },
+    {
+      "operator_id": 446,
+      "name": "Instalinks",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 22
+    },
+    {
+      "operator_id": 467,
+      "name": "Kerala Vision Broadband Pvt Ltd",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 32
+    },
+    {
+      "operator_id": 469,
+      "name": "Kings Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 32
+    },
+    {
+      "operator_id": 478,
+      "name": "Linkio Fibernet Pvt. Ltd.",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 9
+    },
+    {
+      "operator_id": 503,
+      "name": "Mnet Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 18
+    },
+    {
+      "operator_id": 525,
+      "name": "Netplus Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 3
+    },
+    {
+      "operator_id": 558,
+      "name": "AirJaldi - Rural Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 576,
+      "name": "Skylink Fibernet Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 587,
+      "name": "Swifttele Enterprises Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 594,
+      "name": "TIC Fiber Pvt.Ltd.",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 33
+    },
+    {
+      "operator_id": 595,
+      "name": "Timbl Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 609,
+      "name": "Vfibernet Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 616,
+      "name": "Wish Net Pvt Ltd",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 2964,
+      "name": "Rapidmove Broadband Services Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 2965,
+      "name": "Hybrid Internet",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 2972,
+      "name": "Vijayalakshmi Net Services Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 2986,
+      "name": "Megatel Networks Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 2991,
+      "name": "Maruthi Net Cable",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 2992,
+      "name": "Nandbalaji Connecting Zone Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 2993,
+      "name": "VCN Fibernet",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 3000,
+      "name": "S M Giganet Services Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 3009,
+      "name": "Pol Fibernet Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 3013,
+      "name": "SpotNet Connected",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5011,
+      "name": "Ecreado Network Solutions Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5012,
+      "name": "Hightec Network Solutions (OPC) Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5031,
+      "name": "ELL Fibernet",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5032,
+      "name": "Megasurf Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5044,
+      "name": "Radius Broadband Services",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5048,
+      "name": "BACBPL",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5049,
+      "name": "Goodwill Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5061,
+      "name": "Linkway Broadband",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5062,
+      "name": "Shrikshetra Networks Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5063,
+      "name": "Trisha Enterprises",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5080,
+      "name": "Syncbroad Networks Pvt Ltd",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5087,
+      "name": "SNS Internet Services Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5098,
+      "name": "Bindas Network",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5165,
+      "name": "MOU Broadband and Cable Service",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5171,
+      "name": "Infonet Comm Enterprises Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5172,
+      "name": "Intech Online Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5212,
+      "name": "Sparkline Technosys Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5267,
+      "name": "Royal Internet Access Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 0,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5269,
+      "name": "SH True Internet Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5275,
+      "name": "Technosys Teleservices",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5276,
+      "name": "GTPL Broadband Private Limited",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5282,
+      "name": "UTG One Telecom",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 1,
+      "operator_category": 1,
+      "location_id": 0
+    }
+  ]
+}

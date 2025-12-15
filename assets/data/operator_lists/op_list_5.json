@@ -1,0 +1,58 @@
+{
+  "data": [
+    {
+      "operator_id": 1,
+      "name": "Airtel Prepaid",
+      "billFetchResponse": 0,
+      "high_commission_channel": 1,
+      "kyc_required": 0,
+      "operator_category": 5,
+      "location_id": 0
+    },
+    {
+      "operator_id": 5,
+      "name": "BSNL  Prepaid",
+      "billFetchResponse": 0,
+      "high_commission_channel": 0,
+      "kyc_required": 0,
+      "operator_category": 5,
+      "location_id": 0
+    },
+    {
+      "operator_id": 90,
+      "name": "Jio Prepaid",
+      "billFetchResponse": 0,
+      "high_commission_channel": 1,
+      "kyc_required": 0,
+      "operator_category": 5,
+      "location_id": 0
+    },
+    {
+      "operator_id": 91,
+      "name": "MTNL Delhi Prepaid",
+      "billFetchResponse": 0,
+      "high_commission_channel": 1,
+      "kyc_required": 0,
+      "operator_category": 5,
+      "location_id": 0
+    },
+    {
+      "operator_id": 400,
+      "name": "Vi Prepaid",
+      "billFetchResponse": 0,
+      "high_commission_channel": 1,
+      "kyc_required": 0,
+      "operator_category": 5,
+      "location_id": 0
+    },
+    {
+      "operator_id": 508,
+      "name": "MTNL Mumbai Prepaid",
+      "billFetchResponse": 0,
+      "high_commission_channel": 1,
+      "kyc_required": 0,
+      "operator_category": 5,
+      "location_id": 0
+    }
+  ]
+}

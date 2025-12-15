@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "336056199591",
+    "project_id": "msorted",
+    "storage_bucket": "msorted.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:336056199591:android:2c069c36ec24fca99b2e82",
+        "android_client_info": {
+          "package_name": "com.example.msorted"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdl5q_nOnGGExLNEDRPftJ6A9jDaegA-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
