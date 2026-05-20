@@ -12,6 +12,7 @@ import 'package:msorted/components/terms_condition.dart';
 import 'package:msorted/error_screens/not_found_screen.dart';
 import 'package:msorted/error_screens/server_error_screen.dart';
 import 'package:msorted/landing.dart';
+import 'package:msorted/mAds/screens/create_ad.dart';
 import 'package:msorted/mAds/screens/home.dart';
 import 'package:msorted/mcommerce/screens/home.dart';
 import 'package:msorted/mshop/screens/home.dart';
@@ -153,6 +154,12 @@ Route<dynamic>? Function(RouteSettings)? genRoutes = (RouteSettings settings) {
     return MaterialPageRoute(
       builder: (context) {
         return MobileRechargeScreen();
+      },
+    );
+  } else if (settings.name == CreateAdScreen.routeName) {
+    return MaterialPageRoute(
+      builder: (context) {
+        return CreateAdScreen();
       },
     );
   } else {

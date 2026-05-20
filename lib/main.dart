@@ -6,9 +6,9 @@ import 'package:localstorage/localstorage.dart';
 import 'package:msorted/app.dart';
 import 'package:msorted/authentication/cubit/token_cubit.dart';
 import 'package:msorted/authentication/cubit/user_cubit.dart';
-import 'package:msorted/msorted/cubit/bills_cubit.dart';
-import 'package:msorted/msorted/cubit/savings_cubit.dart';
-import 'package:msorted/msorted/cubit/transactions_cubit.dart';
+import 'package:msorted/msorted/cubits/bills_cubit.dart';
+import 'package:msorted/msorted/cubits/savings_cubit.dart';
+import 'package:msorted/msorted/cubits/transactions_cubit.dart';
 
 import 'firebase_options.dart';
 

@@ -3,8 +3,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'package:msorted/components/top_bar.dart';
 import 'package:msorted/msorted/components/billCard.dart';
-import 'package:msorted/msorted/cubit/bills_cubit.dart';
-import 'package:msorted/msorted/datasource/bills_remote_datasource.dart';
+import 'package:msorted/msorted/cubits/bills_cubit.dart';
+import 'package:msorted/msorted/datasources/bills_remote_datasource.dart';
 import 'package:msorted/msorted/models/bills_model.dart';
 import 'package:msorted/msorted/screens/add_bill.dart';
 import 'package:msorted/msorted/screens/home.dart';

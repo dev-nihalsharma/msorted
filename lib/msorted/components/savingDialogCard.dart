@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:msorted/authentication/cubit/user_cubit.dart';
-import 'package:msorted/msorted/cubit/savings_cubit.dart';
-import 'package:msorted/msorted/datasource/saving_wallet_remote_datasource.dart';
+import 'package:msorted/msorted/cubits/savings_cubit.dart';
+import 'package:msorted/msorted/datasources/saving_wallet_remote_datasource.dart';
 import 'package:msorted/msorted/models/savings_model.dart';
 import 'package:msorted/utils/constants/colors.dart';
 import 'package:msorted/utils/formatters/formatters.dart';

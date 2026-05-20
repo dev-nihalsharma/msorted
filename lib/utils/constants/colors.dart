@@ -23,7 +23,7 @@ class ColorPalate {
   static const LinearGradient mPartnersBG = LinearGradient(
       colors: [Color(0xFFF6FFFE), whiteBG], begin: Alignment.topCenter, end: Alignment.bottomCenter);
   static const LinearGradient mAdsBG = LinearGradient(
-      colors: [Color(0xFFFFEFD9), whiteBG], begin: Alignment.topCenter, end: Alignment.bottomCenter);
+      colors: [Color(0xFFEBD9EB), whiteBG], begin: Alignment.topCenter, end: Alignment.bottomCenter);
 
   static const Color whiteBG = Color(0xFFF7F7F7);
 
