@@ -40,9 +40,12 @@ class DefaultFirebaseOptions {
     }
   }
 
+final String _fireBaseApiKey = dotenv.env['FIRE_BASE_API_KEY']!;
+final String _fireBaseAppId = dotenv.env['FIRE_BASE_APP_ID']!;
+
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyC0muyzHOCMMSgt_OPKgJiFcUr5pbQ77Hg',
-    appId: '1:336056199591:web:a45a8ee238a0c45e9b2e82',
+    apiKey: _fireBaseApiKey,
+    appId: _fireBaseAppId,
     messagingSenderId: '336056199591',
     projectId: 'msorted',
     authDomain: 'msorted.firebaseapp.com',
@@ -50,16 +53,16 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyAdl5q_nOnGGExLNEDRPftJ6A9jDaegA-I',
-    appId: '1:336056199591:android:2c069c36ec24fca99b2e82',
+    apiKey: _fireBaseApiKey,
+    appId: _fireBaseAppId,
     messagingSenderId: '336056199591',
     projectId: 'msorted',
     storageBucket: 'msorted.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBDtR-XFeHTJ7Un34TjxEMuqRxLeB2bG-E',
-    appId: '1:336056199591:ios:ad1bb61fd33803589b2e82',
+    apiKey: _fireBaseApiKey,
+    appId: _fireBaseAppId,
     messagingSenderId: '336056199591',
     projectId: 'msorted',
     storageBucket: 'msorted.firebasestorage.app',
@@ -67,8 +70,8 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBDtR-XFeHTJ7Un34TjxEMuqRxLeB2bG-E',
-    appId: '1:336056199591:ios:ad1bb61fd33803589b2e82',
+    apiKey: _fireBaseApiKey,
+    appId: _fireBaseAppId,
     messagingSenderId: '336056199591',
     projectId: 'msorted',
     storageBucket: 'msorted.firebasestorage.app',
@@ -76,8 +79,8 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyC0muyzHOCMMSgt_OPKgJiFcUr5pbQ77Hg',
-    appId: '1:336056199591:web:3300b40b308221a39b2e82',
+    apiKey: _fireBaseApiKey,
+    appId: _fireBaseAppId,
     messagingSenderId: '336056199591',
     projectId: 'msorted',
     authDomain: 'msorted.firebaseapp.com',
