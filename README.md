@@ -1,16 +1,14 @@
 # msorted
 
-A new Flutter project.
+MSorted: Micro Fintech App — IOS/Android,
+A fullstack micro fintech app that simplifies everyday money management and Budgeting with User Centric Features
 
-## Getting Started
+– Savings Pot - Create/Delete Pot, Add/Remove Amount to Saving Pot
+– Utility Billing & Payment - Add Your Utility Bills, View & Pay your Unpaid Bills
+– Ads System For Local Vendors - Vendor Auth & Verification, Create Ad Draft & Select Radius, Publish Ad
+Campaigns, Campaign Visible to users within Radius from vendor
 
-This project is a starting point for a Flutter application.
+Tools & technologies used: Flutter, Django-Rest framework, Postgres, Razorpay, Eko’s API (To fetch Bills),
+EC2, PCI-DSS Complient, Langchain, RAGs
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Drive: [View Demo](https://drive.google.com/drive/folders/1-DdLoY20EoAZtwBRdldg6l51WM6gDX6-?usp=sharing)
